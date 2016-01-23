@@ -47,6 +47,6 @@ The form must properly handle any number of toppings, including none, perfectly.
 
 If the customer orders no toppings, instead the feedback should be something like:
 
-   > You ordered a sundae with no toppings. That sounds boring!
+    > You ordered a sundae with no toppings. That sounds boring!
 
 **Extra Credit:** 10 extra points for using 2 more toppings and handling the "and" issue perfectly!
