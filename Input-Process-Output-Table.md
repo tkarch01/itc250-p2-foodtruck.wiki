@@ -1,4 +1,4 @@
-#Input Process Output Table****
+#Input Process Output Table
 
 <table>
 <tr>
