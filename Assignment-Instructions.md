@@ -39,7 +39,7 @@ Build a PHP page that uses a form to allow clients to build their own sundae and
 
 Once the user has ordered their sundae, you must produce output similar to this:
 
-**You ordered a sundae with chocolate, pineapple and peanuts**
+    > You ordered a sundae with chocolate, pineapple and peanuts
 
 Note the placement of the word AND. You must get the syntax perfect for 100%. This means the word and is added (or removed) depending on the choices of the customer.  No comma is allowed just before the word "and" (no serial comma - interesting background info (Links to an external site.))
 
@@ -47,6 +47,6 @@ The form must properly handle any number of toppings, including none, perfectly.
 
 If the customer orders no toppings, instead the feedback should be something like:
 
-**You ordered a sundae with no toppings. That sounds boring!**
+   > You ordered a sundae with no toppings. That sounds boring!
 
 **Extra Credit:** 10 extra points for using 2 more toppings and handling the "and" issue perfectly!
